@@ -1,0 +1,5 @@
+{
+  "name": "ERP Data Viewer",
+  "description": "A simple ERP data viewer with JSON upload, search, and local storage persistence.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "LOCATION": "D-1-1-1",
+    "ERP_NO": "6E2245C0",
+    "NAME": "MCR03 EZP F 3.3K",
+    "ERP_SPEC": "3.3K/F/1608",
+    "LABEL_SPEC": "MCR03 EZP F 3.3K",
+    "Maker": "ROHM",
+    "moq": 3000
+  },
+  {
+    "LOCATION": "D-1-1-2",
+    "ERP_NO": "6E2245C1",
+    "NAME": "RES 10K OHM 1/10W 1% 0603",
+    "ERP_SPEC": "10K/F/1608",
+    "LABEL_SPEC": "RES 10K OHM 1/10W 1% 0603",
+    "Maker": "YAGEO",
+    "moq": 5000
+  },
+  {
+    "LOCATION": "A-2-3-4",
+    "ERP_NO": "7F1122D3",
+    "NAME": "CAP CER 0.1UF 50V X7R 0805",
+    "ERP_SPEC": "0.1UF/50V/2012",
+    "LABEL_SPEC": "CAP CER 0.1UF 50V X7R 0805",
+    "Maker": "SAMSUNG",
+    "moq": 4000
+  }
+]
